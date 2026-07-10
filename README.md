@@ -65,9 +65,22 @@
 
 ---
 ### Projects 🚣🏻‍♂️
-
 <details open>
-<summary><h3>📅 2025 — Latest Builds & Hackathon Wins </h3></summary>
+<summary><h3>📅 2026 : Latest Builds & Hackathon Wins </h3></summary>
+
+| Name | Description | Source Code | Deployed At | Built with 🤍 At |
+|:----:|:------------|:-----------:|:-----------:|:--------:|
+| **Playces.fun** | Play-and-earn events, online or at the venue. Set up an event page, invite friends, and play head-to-head | [Repo](https://github.com/Vib-UX/playce) | [Prod](https://playces.fun) | 🏆 [ETHGlobal NYC 🇺🇸](https://ethglobal.com/showcase/playce-0emjn) |
+| **Nexora** | Post-quantum smart account stack (EIP-8141) on an Arbitrum Orbit chain with Stylus and Rust, designed to make Ethereum-style wallets safe in a world where classical signatures break | [Repo](https://github.com/Vib-UX/nexora) | [Prod](https://nexorapq.in/) | 🏆 [Open Agents](https://x.com/crypto_vib/status/2051945260155277454?s=20) |
+| **TipSats** | Orchestrated sats tipping for Rumble. Lightning in, stablecoin out to creators for sub-dollar instant tips, plus Nostr to boost the creator economy | [Repo](https://github.com/Vib-UX/tipsats) | [Prod](https://tipsats.vercel.app/) | 🏅 [Tether Galactica WDK Edition](https://x.com/crypto_vib/status/2045144730519130614?s=20) |
+| **Agent of Sats** | BTC-native strategy agent for Hyperliquid BTC perps with ERC-8004 on-chain identity, powered by Moltbook | [Repo](https://github.com/Vib-UX/Agent-of-Sats) | [Showcase](https://ethglobal.com/showcase/agent-of-sats-gic13) | [HackMoney](https://ethglobal.com/showcase/agent-of-sats-gic13) |
+| **HypeSwipe** | Tinder For Trading, BTC-funded betting app for perps where users swipe left or right on simple trade ideas, while a vault in the background manages leverage, baskets, and risk | [Repo](https://github.com/Vib-UX/HypeSwipe) | [Prod](https://hype-swipe.vercel.app/) | [Hyperliquid London Encode Club 🇬🇧](https://www.encodeclub.com/programmes/hyperliquid-london-hackathon) |
+
+---
+</details>
+
+<details close>
+<summary><h3>📅 2025 : Global Tour with Hackathon Wins </h3></summary>
 
 | Name | Description | Source Code | Deployed At | Built with 🤍 At |
 |:----:|:------------|:-----------:|:-----------:|:--------:|
@@ -94,7 +107,7 @@
 
 
   <details>
-  <summary><h3>📅 2024 — Earlier Experiments & Hackathons 🌍</h3></summary>
+  <summary><h3>📅 2024 : Earlier Experiments & Hackathons 🌍</h3></summary>
 
 | Name | Description | Source Code | Deployed At | Built with 🤍 At |
 |:----:|:------------|:-----------:|:-----------:|:--------:|
@@ -117,7 +130,23 @@
 
 ---
 <h3>⚙️ Open Source 🌐</h3>
-
+<h4>Tether (AI & Bitcoin) </h4>
+<ul>
+  <li>🎬 <strong>QVAC SDK: GenAI Video Generation (C++)</strong>
+    <ul>
+      <li>Contributing LTX-2.3 video-generation support to Tether’s QVAC diffusion engine (<code>qvac-ext-stable-diffusion.cpp</code>), bringing text-to-video and image-to-video closer to on-device GenAI.</li>
+      <li>Built GGUF conversion tooling for the LTX-2.3 video DiT (video-stream only), model registration/auto-detection, and load-on-CPU scaffolding with CI smoke tests.</li>
+      <li>Work spans model conversion, DiT architecture wiring, and inference scaffolding for generative video inside the QVAC stack. <a href="https://github.com/tetherto/qvac-ext-stable-diffusion.cpp/pull/8">GitHub PR</a></li>
+    </ul>
+  </li>
+  <li>⚡ <strong>Extends TWDK Nostr: Publish After Payout</strong> (TypeScript)
+    <ul>
+      <li>Extended the Tether Wallet Development Kit path with Nostr publish-after-payout so tipped channels gain visibility and engagement on the social graph.</li>
+      <li>Shipped a Publish + NWC bridge and an end-to-end tip pipeline: pay bolt11 → wait for USDT → ERC-4337 batch → Nostr note, using <code>@tetherto/wdk-wallet-spark</code>, <code>@tetherto/wdk-wallet-evm-erc-4337</code>, and <code>nostr-tools</code>.</li>
+      <li>Published <a href="https://www.npmjs.com/package/wdk-wallet-nostr"><code>wdk-wallet-nostr</code></a>: a WDK wallet module for NIP-06 derivation, Schnorr signing, and relay event publishing. <a href="https://github.com/Vib-UX/tipsats">TipSats</a> · <a href="https://github.com/Vib-UX/wdk-wallet-nostr">wdk-wallet-nostr</a></li>
+    </ul>
+  </li>
+</ul>
 <h4>Glittr.fi (DeFi on Bitcoin)</h4>
 <ul>
   <li>🔄 <strong>Adds Constant-Sum Market Maker (CSMM) Logic to Glittr Core</strong> (Rust) 
