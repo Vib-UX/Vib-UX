@@ -79,7 +79,7 @@
 ---
 </details>
 
-<details>
+<details open>
 <summary><h3>📅 2025 : Global Tour with Hackathon Wins </h3></summary>
 
 | Name | Description | Source Code | Deployed At | Built with 🤍 At |
