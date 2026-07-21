@@ -3,7 +3,7 @@
 <span align="right"><img src="https://komarev.com/ghpvc/?username=Vib-UX&style=flat-square&color=blue" alt="Profile Views" /></span> </h3>
 
 
-<p align="left"> Hacker at heart, shipping on Bitcoin & Web3. I architect, break, and rebuild from blockchain protocols to DevOps pipelines.<br/> Hackathon-native 🏆 and open-source explorer, always leveling up 📈. </p>
+<p align="left"> Hacker at heart, shipping on AI x Web3. I architect, break, and rebuild from blockchain protocols to DevOps pipelines.<br/> Hackathon-native 🏆 and open-source explorer, always leveling up 📈. </p>
 
 
 
